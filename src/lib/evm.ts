@@ -1,4 +1,4 @@
-import { erc20Abi } from 'viem/abi'
+import { erc20Abi } from 'viem'
 const burnAddress = '0x000000000000000000000000000000000000dEaD'
 export async function burnAllErc20(walletClient: any, tokens: {address: string, decimals:number, balance:string}[]){
   const enable = (import.meta.env.VITE_ENABLE_BURN === 'true')
