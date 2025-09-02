@@ -1,0 +1,33 @@
+{
+  "name": "burner-dapp-real",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "netlify:serve": "netlify dev"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.7",
+    "@solana/web3.js": "^1.95.3",
+    "@web3modal/solana": "^4.1.0",
+    "@web3modal/wagmi": "^5.0.0",
+    "viem": "^2.18.0",
+    "wagmi": "^2.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.73",
+    "@types/react-dom": "^18.2.24",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.3",
+    "netlify-cli": "^17.33.1",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
